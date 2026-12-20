@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.ScreenLens" parent="Theme.Material3.DayNight.NoActionBar" />
+    <style name="Theme.ScreenLens.Transparent" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>
